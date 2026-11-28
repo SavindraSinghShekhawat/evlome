@@ -11,11 +11,11 @@ export const suiteApps = [
     category: 'Biometrics, Math & Precision',
     tagline: 'Clinical biometrics, metabolic models, and precision conversions.',
     heroTagline: 'Pure mathematical rigor. In your pocket.',
-    desc: 'Mifflin-St Jeor metabolic expenditure, US Navy body composition, macronutrient distribution, loan schedules, and 9-dimensional conversions. Computed entirely offline.',
+    desc: 'Mifflin-St Jeor metabolic expenditure, US Navy body composition, macronutrient distribution, loan schedules, and 9-dimensional conversions. Computed entirely on-device.',
     stats: [
       { value: '9', label: 'Conversion Dimensions' },
       { value: '4', label: 'Macro Split Frameworks' },
-      { value: '0', label: 'Data Transmitted' },
+      { value: '0', label: 'Ads or Trackers' },
       { value: '100%', label: 'On-Device Vault' }
     ],
     highlights: [
@@ -57,9 +57,9 @@ export const suiteApps = [
     title: 'Cycle',
     eyebrow: 'REPRODUCTIVE PRIVACY',
     category: "Women's Health & Hormonal Rhythm",
-    tagline: 'Roetzer sympto-thermal tracking and encrypted hormonal rhythm.',
-    heroTagline: 'Your rhythm. Your body. Encrypted on device.',
-    desc: 'Four-phase hormonal tracking and Roetzer sympto-thermal ovulation forecasting — encrypted locally with zero cloud servers or commercial trackers.',
+    tagline: 'Roetzer sympto-thermal tracking and private on-device hormonal rhythm.',
+    heroTagline: 'Your rhythm. Your body. Private on your device.',
+    desc: 'Four-phase hormonal tracking and Roetzer sympto-thermal ovulation forecasting — stored privately on your device with zero ad trackers.',
     stats: [
       { value: '4', label: 'Hormonal Rhythm Phases' },
       { value: '13', label: 'Symptom Trackers' },

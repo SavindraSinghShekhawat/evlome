@@ -55,7 +55,7 @@ export const renderCalculatorPrivacy = (previousPath = '') => {
         <div class="privacy-hero">
           <span class="section-label">LEGAL & PRIVACY &bull; CALCULATOR+</span>
           <h1 class="privacy-title">Privacy Policy for EVLOME Calculator+</h1>
-          <p class="privacy-subtitle">Effective Date: October 15, 2026 &bull; Official Application Privacy Notice</p>
+          <p class="privacy-subtitle">Effective Date: November 28, 2026 &bull; Official Application Privacy Notice</p>
           <div style="margin-top: 0.75rem;">
             <a href="/calculator/terms" class="quiet-link" onclick="if(event) { event.preventDefault(); navigate('/calculator/terms'); }">
               View Calculator+ Terms of Service &rarr;
@@ -65,7 +65,7 @@ export const renderCalculatorPrivacy = (previousPath = '') => {
 
         <div class="privacy-callout-card">
           <p class="privacy-callout-text">
-            <strong>On-Device Mathematical Vault:</strong> EVLOME Calculator+ processes all arithmetic, clinical biometrics (Mifflin-St Jeor BMR/TDEE, Navy body fat %, macro distribution), and financial amortization schedules exclusively on your device. We never transmit your biometric inputs or calculations to external advertising or analytics networks.
+            <strong>On-Device Mathematical Vault:</strong> EVLOME Calculator+ processes all arithmetic, clinical biometrics (Mifflin-St Jeor BMR/TDEE, US Navy body fat %, macro distribution), and financial amortization schedules exclusively on your device. We never transmit your biometric inputs or personal calculations to advertising or analytics networks.
           </p>
         </div>
 
@@ -75,7 +75,7 @@ export const renderCalculatorPrivacy = (previousPath = '') => {
             <div class="privacy-commitment-card">
               <div class="commitment-badge">01</div>
               <h3 class="commitment-title">On-Device Processing</h3>
-              <p class="commitment-desc">Biometric measurements (height, weight, body circumferences) and calculations are computed locally using your hardware processor and stored in your device's private vault.</p>
+              <p class="commitment-desc">Biometric measurements (height, weight, body circumferences) and calculations are computed locally using your hardware processor and stored in your device's private storage.</p>
             </div>
             <div class="privacy-commitment-card">
               <div class="commitment-badge">02</div>
@@ -84,13 +84,13 @@ export const renderCalculatorPrivacy = (previousPath = '') => {
             </div>
             <div class="privacy-commitment-card">
               <div class="commitment-badge">03</div>
-              <h3 class="commitment-title">100% Offline &amp; Guest Access</h3>
-              <p class="commitment-desc">Access all clinical biometrics, everyday math, financial models, and conversion tools completely offline without ever being required to create an account.</p>
+              <h3 class="commitment-title">Offline-Ready &amp; No Account</h3>
+              <p class="commitment-desc">Access all clinical biometrics, everyday math, financial models, and conversion tools offline without ever creating an account.</p>
             </div>
             <div class="privacy-commitment-card">
               <div class="commitment-badge">04</div>
-              <h3 class="commitment-title">Instant Local Purging</h3>
-              <p class="commitment-desc">You retain unconditional ownership over your numbers. Clear your calculation history, custom presets, or cached variables at any time with a single tap in Settings.</p>
+              <h3 class="commitment-title">Local Control &amp; Clearing</h3>
+              <p class="commitment-desc">You retain full ownership over your data. Clear Standard Calculator history or recent unit conversions directly inside those tools, or wipe all local data via device app storage or uninstalling.</p>
             </div>
           </div>
         </div>
@@ -98,9 +98,10 @@ export const renderCalculatorPrivacy = (previousPath = '') => {
         <div class="privacy-content-block" style="margin-top: 32px;">
           <h2 class="privacy-block-heading">1. Information Handled by Calculator+</h2>
           <p class="privacy-section-desc" style="margin-bottom: 16px;">
-            <strong>Biometrics &amp; Physical Measurements:</strong> Anthropometric inputs you enter (height, weight, age, biological sex, neck, waist, and hip circumferences for Mifflin-St Jeor and US Navy body fat equations) are stored strictly within your local on-device database.<br/><br/>
-            <strong>Calculation &amp; Financial Records:</strong> Calculation history, loan principal/amortization variables, compound interest models, unit conversions, and custom tally counts remain on-device.<br/><br/>
-            <strong>Account Data (Optional):</strong> If you choose to authenticate to enable EVLOME One cross-device history synchronization, we store your account email and authentication user ID securely solely to maintain your session.<br/><br/>
+            <strong>Biometrics &amp; Physical Measurements:</strong> Anthropometric inputs you enter (height, weight, age, biological sex, neck, waist, and hip circumferences for Mifflin-St Jeor and US Navy body fat equations) are computed locally on your device and are never uploaded to our servers.<br/><br/>
+            <strong>Calculation History &amp; Preferences:</strong> Standard calculation history, recent unit conversions, favorites, and theme preferences remain strictly in your local on-device database.<br/><br/>
+            <strong>Live Currency Rates (Network Fetch):</strong> When you open the Currency Converter, the app fetches current exchange rates from a public third-party currency rate service and caches them locally for offline fallback. No personal or biometric data is sent with this request.<br/><br/>
+            <strong>Feedback &amp; Update Checks (Optional):</strong> If you choose to submit feedback via <em>Send Feedback</em>, your message along with basic app and device diagnostics (device identifier, OS version, device model, and app version) is sent to our backend solely to investigate bugs and respond to requests. Checking for updates transmits only the app name and platform (iOS or Android).<br/><br/>
             <strong>Diagnostics:</strong> Anonymized OS crash reports provided via Apple App Store or Google Play console (which you may opt out of via operating system settings).
           </p>
 
@@ -111,7 +112,7 @@ export const renderCalculatorPrivacy = (previousPath = '') => {
 
           <h2 class="privacy-block-heading" style="margin-top: 24px;">3. Data Retention &amp; Deletion</h2>
           <p class="privacy-section-desc" style="margin-bottom: 16px;">
-            You can clear all calculation records and biometric profiles instantly by resetting history in Settings or deleting the application. If you created an optional cloud account, you can permanently delete your account and all associated cloud records at any time in Account Settings or by contacting us.
+            You can clear Standard Calculator history and recent unit conversions directly within those screens, or erase all locally stored app data at any time by clearing app storage in your device settings or uninstalling the application. To request removal of any feedback submission you voluntarily sent, contact us via email.
           </p>
         </div>
 
@@ -135,7 +136,7 @@ export const renderCalculatorTerms = (previousPath = '') => {
         <div class="privacy-hero">
           <span class="section-label">LEGAL & TERMS &bull; CALCULATOR+</span>
           <h1 class="privacy-title">Terms of Service for EVLOME Calculator+</h1>
-          <p class="privacy-subtitle">Effective Date: October 15, 2026 &bull; Official Application Terms</p>
+          <p class="privacy-subtitle">Effective Date: November 28, 2026 &bull; Official Application Terms</p>
           <div style="margin-top: 0.75rem;">
             <a href="/calculator/privacy" class="quiet-link" onclick="if(event) { event.preventDefault(); navigate('/calculator/privacy'); }">
               View Calculator+ Privacy Policy &rarr;
@@ -164,13 +165,13 @@ export const renderCalculatorTerms = (previousPath = '') => {
             </div>
             <div class="privacy-commitment-card">
               <div class="commitment-badge">03</div>
-              <h3 class="commitment-title">Transparent Subscriptions</h3>
-              <p class="commitment-desc">Optional EVLOME One cross-device history sync is billed directly through your Apple App Store or Google Play account with effortless cancellation.</p>
+              <h3 class="commitment-title">Free Core &amp; Transparent Upgrades</h3>
+              <p class="commitment-desc">Core calculators and tools are free without subscriptions. Any optional future EVLOME Pass upgrades will be billed transparently via Apple App Store or Google Play.</p>
             </div>
             <div class="privacy-commitment-card">
               <div class="commitment-badge">04</div>
               <h3 class="commitment-title">Unconditional Ownership</h3>
-              <p class="commitment-desc">You retain full ownership over all calculations, custom variables, and notes created in Calculator+.</p>
+              <p class="commitment-desc">You retain full ownership over all calculations, favorites, and inputs created in Calculator+.</p>
             </div>
           </div>
         </div>
@@ -187,9 +188,9 @@ export const renderCalculatorTerms = (previousPath = '') => {
             <strong>Financial Calculations:</strong> Loan amortization schedules, compound interest growth projections, tip calculations, and currency conversions are mathematical models for estimation purposes only and must not replace professional financial, tax, or legal counsel.
           </p>
 
-          <h2 class="privacy-block-heading" style="margin-top: 24px;">3. Subscriptions &amp; In-App Purchases (EVLOME One)</h2>
+          <h2 class="privacy-block-heading" style="margin-top: 24px;">3. Optional Future Subscriptions (EVLOME One)</h2>
           <p class="privacy-section-desc" style="margin-bottom: 16px;">
-            Optional cloud backup and cross-device sync features may be offered as auto-renewing subscriptions through your Apple App Store or Google Play account. Subscriptions can be managed or canceled anytime in your device account settings at least 24 hours prior to renewal.
+            Calculator+ core tools are free to use without a subscription. If optional cloud backup, cross-device sync, or pro features are offered in future updates, they will be billed as auto-renewing subscriptions through your Apple App Store or Google Play account and can be managed or canceled anytime in device account settings at least 24 hours prior to renewal.
           </p>
 
           <h2 class="privacy-block-heading" style="margin-top: 24px;">4. User Content &amp; Data Ownership</h2>
@@ -223,7 +224,7 @@ export const renderCyclePrivacy = (previousPath = '') => {
         <div class="privacy-hero">
           <span class="section-label">LEGAL & PRIVACY &bull; CYCLE</span>
           <h1 class="privacy-title">Privacy Policy for EVLOME Cycle</h1>
-          <p class="privacy-subtitle">Effective Date: October 15, 2026 &bull; Official Application Privacy Notice</p>
+          <p class="privacy-subtitle">Effective Date: November 28, 2026 &bull; Official Application Privacy Notice</p>
           <div style="margin-top: 0.75rem;">
             <a href="/cycle/terms" class="quiet-link" onclick="if(event) { event.preventDefault(); navigate('/cycle/terms'); }">
               View Cycle Terms of Service &rarr;
@@ -233,7 +234,7 @@ export const renderCyclePrivacy = (previousPath = '') => {
 
         <div class="privacy-callout-card">
           <p class="privacy-callout-text">
-            <strong>Zero Health Data Brokering:</strong> EVLOME Cycle is engineered around absolute reproductive privacy. Your menstrual records, Basal Body Temperature (BBT), sympto-thermal observations, and intimate health journals are stored in an encrypted vault directly on your device. We operate zero trackers, zero advertising SDKs, and will never sell or broker your reproductive health data.
+            <strong>Zero Health Data Brokering:</strong> EVLOME Cycle is engineered around reproductive privacy. Your menstrual records, Basal Body Temperature (BBT), sympto-thermal observations, and daily health logs are stored locally in your device's OS-protected app storage. We operate zero advertising SDKs, zero third-party behavioral trackers, and will never sell or broker your reproductive health data.
           </p>
         </div>
 
@@ -242,8 +243,8 @@ export const renderCyclePrivacy = (previousPath = '') => {
           <div class="privacy-commitments-grid">
             <div class="privacy-commitment-card">
               <div class="commitment-badge">01</div>
-              <h3 class="commitment-title">Encrypted On-Device Vault</h3>
-              <p class="commitment-desc">All period dates, temperature readings, cervical fluid observations, and symptom notes stay encrypted locally on your personal hardware.</p>
+              <h3 class="commitment-title">On-Device Local Storage</h3>
+              <p class="commitment-desc">All period dates, temperature readings, cervical fluid observations, and symptom notes stay locally in your device's OS-protected private app storage.</p>
             </div>
             <div class="privacy-commitment-card">
               <div class="commitment-badge">02</div>
@@ -257,8 +258,8 @@ export const renderCyclePrivacy = (previousPath = '') => {
             </div>
             <div class="privacy-commitment-card">
               <div class="commitment-badge">04</div>
-              <h3 class="commitment-title">Total Sovereign Deletion</h3>
-              <p class="commitment-desc">Export your cycle history or permanently wipe your local health vault with a single tap in Settings.</p>
+              <h3 class="commitment-title">Local Data Ownership</h3>
+              <p class="commitment-desc">Delete individual daily logs inside the app, or remove all locally stored cycle data anytime via device app storage or uninstalling.</p>
             </div>
           </div>
         </div>
@@ -266,9 +267,9 @@ export const renderCyclePrivacy = (previousPath = '') => {
         <div class="privacy-content-block" style="margin-top: 32px;">
           <h2 class="privacy-block-heading">1. Information Handled by Cycle</h2>
           <p class="privacy-section-desc" style="margin-bottom: 16px;">
-            <strong>Menstrual &amp; Hormonal Telemetry:</strong> Cycle start and end dates, flow intensity, Basal Body Temperature (BBT) biphasic readings, Ovulation Predictor Kit (LH surge) results, cervical mucus consistency, and sexual activity dates are stored strictly in your local device vault.<br/><br/>
+            <strong>Menstrual &amp; Hormonal Telemetry:</strong> Cycle start and end dates, flow intensity, Basal Body Temperature (BBT) readings, Ovulation Predictor Kit (LH surge) results, cervical mucus consistency, and sexual activity logs are stored strictly in your local on-device database.<br/><br/>
             <strong>Symptom &amp; Mood Journal:</strong> Daily logs covering 13 physical symptoms and 12 mood states are retained exclusively on your device.<br/><br/>
-            <strong>Account Data (Optional):</strong> If you choose to sign in to enable EVLOME One cross-device sync, your credentials and end-to-end encrypted backup are stored securely solely to maintain multi-device access.<br/><br/>
+            <strong>Feedback &amp; Update Checks (Optional):</strong> Cycle requires no account and does not upload your cycle logs to our servers. If you voluntarily use <em>Send Feedback</em>, your message along with basic app and device diagnostics (device identifier, OS version, device model, and app version) is sent to our backend solely to investigate bugs. Checking for updates transmits only the app name and platform (iOS or Android).<br/><br/>
             <strong>Zero Commercial Analytics:</strong> No third-party health analytics, behavioral trackers, or marketing SDKs are embedded in the app.
           </p>
 
@@ -277,9 +278,9 @@ export const renderCyclePrivacy = (previousPath = '') => {
             EVLOME Cycle is strictly for personal menstrual observation and wellness self-tracking. <strong>It is NOT intended, certified, or designed as a form of contraception or birth control, nor as a substitute for professional clinical medical advice, gynecological diagnosis, or treatment.</strong>
           </p>
 
-          <h2 class="privacy-block-heading" style="margin-top: 24px;">3. Data Sovereignty &amp; Deletion</h2>
+          <h2 class="privacy-block-heading" style="margin-top: 24px;">3. Data Retention &amp; Deletion</h2>
           <p class="privacy-section-desc" style="margin-bottom: 16px;">
-            You can instantly erase all cycle entries, intimate logs, and temperature observations directly in app settings. If you created an optional cloud account, you can permanently delete your account and all associated cloud records at any time via Account Settings or by contacting us.
+            You can remove individual daily logs inside the app, or erase all locally stored cycle entries and symptom records at any time by clearing app storage in your device settings or uninstalling the application. To request removal of any feedback submission you voluntarily sent, contact us via email.
           </p>
         </div>
 
@@ -303,7 +304,7 @@ export const renderCycleTerms = (previousPath = '') => {
         <div class="privacy-hero">
           <span class="section-label">LEGAL & TERMS &bull; CYCLE</span>
           <h1 class="privacy-title">Terms of Service for EVLOME Cycle</h1>
-          <p class="privacy-subtitle">Effective Date: October 15, 2026 &bull; Official Application Terms</p>
+          <p class="privacy-subtitle">Effective Date: November 28, 2026 &bull; Official Application Terms</p>
           <div style="margin-top: 0.75rem;">
             <a href="/cycle/privacy" class="quiet-link" onclick="if(event) { event.preventDefault(); navigate('/cycle/privacy'); }">
               View Cycle Privacy Policy &rarr;
@@ -332,13 +333,13 @@ export const renderCycleTerms = (previousPath = '') => {
             </div>
             <div class="privacy-commitment-card">
               <div class="commitment-badge">03</div>
-              <h3 class="commitment-title">Transparent Subscriptions</h3>
-              <p class="commitment-desc">Optional EVLOME One multi-device encrypted backup is billed transparently through your Apple App Store or Google Play account.</p>
+              <h3 class="commitment-title">Free Core &amp; Transparent Upgrades</h3>
+              <p class="commitment-desc">Core cycle tracking is free without subscriptions. Any optional future EVLOME Pass upgrades will be billed transparently via Apple App Store or Google Play.</p>
             </div>
             <div class="privacy-commitment-card">
               <div class="commitment-badge">04</div>
               <h3 class="commitment-title">Intimate Data Sovereignty</h3>
-              <p class="commitment-desc">You own all cycle entries and symptom records. Export or permanently purge your health vault anytime.</p>
+              <p class="commitment-desc">You own all cycle entries and symptom records stored on your device and can delete logs or remove app data anytime.</p>
             </div>
           </div>
         </div>
@@ -357,9 +358,9 @@ export const renderCycleTerms = (previousPath = '') => {
             <strong>User Assumption of Risk:</strong> You assume full and exclusive responsibility for decisions made regarding sexual activity, contraception, family planning, and healthcare consultations.
           </p>
 
-          <h2 class="privacy-block-heading" style="margin-top: 24px;">3. Subscriptions &amp; In-App Purchases (EVLOME One)</h2>
+          <h2 class="privacy-block-heading" style="margin-top: 24px;">3. Optional Future Subscriptions (EVLOME One)</h2>
           <p class="privacy-section-desc" style="margin-bottom: 16px;">
-            Optional cloud sync and encrypted backup billed via Apple ID / Google Play. Auto-renewing, cancelable anytime in device account settings at least 24 hours prior to renewal.
+            EVLOME Cycle core tracking features are free to use without a subscription. If optional cloud backup, cross-device sync, or pro features are offered in future updates, they will be billed as auto-renewing subscriptions through your Apple App Store or Google Play account and can be managed or canceled anytime in device account settings at least 24 hours prior to renewal.
           </p>
 
           <h2 class="privacy-block-heading" style="margin-top: 24px;">4. User Content &amp; Data Sovereignty</h2>
@@ -750,8 +751,8 @@ export const renderGlobalPrivacy = (previousPath = '') => {
         <div class="privacy-content-block" style="margin-top: 32px;">
           <h2 class="privacy-block-heading">1. Product-by-Product Data Handling</h2>
           <p class="privacy-section-desc" style="margin-bottom: 16px;">
-            <strong>EVLOME Calculator+:</strong> Anthropometric measurements (height, weight, body circumferences) and calculation records are stored locally. Zero external transmission.<br/><br/>
-            <strong>EVLOME Cycle:</strong> Menstrual telemetry, Basal Body Temperature (BBT), cervical fluid stages, and 13 symptom categories are retained in an isolated, encrypted on-device vault.<br/><br/>
+            <strong>EVLOME Calculator+:</strong> Anthropometric measurements (height, weight, body circumferences) and calculation records are stored locally on your device. Network access is limited to optional public currency rate fetches, user-initiated feedback submissions, and version update checks.<br/><br/>
+            <strong>EVLOME Cycle:</strong> Menstrual telemetry, Basal Body Temperature (BBT), cervical fluid stages, and 13 symptom categories are stored locally in your device's OS-protected app storage. Network access is limited to optional user-initiated feedback submissions and version update checks.<br/><br/>
             <strong>EVLOME Ludo Prince:</strong> Real-time multiplayer session tokens and matchmaking states are processed securely via Firebase and discarded after match conclusion. Offline vs AI and pass-and-play matches remain 100% on-device.<br/><br/>
             <strong>EVLOME Pawdoku:</strong> Sanctuary pets, decor customization, and puzzle progression are stored exclusively on your device with zero remote tracking.<br/><br/>
             <strong>EVLOME Activity &amp; Nutrition:</strong> Kinetic workout splits, barbell plate math, fasting timers, and macronutrient targets are recorded locally on your device.<br/><br/>
