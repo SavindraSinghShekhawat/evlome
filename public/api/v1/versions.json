@@ -1,0 +1,58 @@
+{
+  "cycle": {
+    "ios": {
+      "latest_version": "1.0.1",
+      "min_supported_version": "1.0.0",
+      "store_url": "https://apps.apple.com/app/id6816452459",
+      "update_message": "Bug fixes and performance improvements."
+    },
+    "android": {
+      "latest_version": "1.0.1",
+      "min_supported_version": "1.0.0",
+      "store_url": "https://play.google.com/store/apps/details?id=com.evlome.cycle",
+      "update_message": "Bug fixes and performance improvements."
+    }
+  },
+  "calculator": {
+    "ios": {
+      "latest_version": "1.0.0",
+      "min_supported_version": "1.0.0",
+      "store_url": "https://apps.apple.com/app/id6816352413",
+      "update_message": "Bug fixes and performance improvements."
+    },
+    "android": {
+      "latest_version": "1.0.0",
+      "min_supported_version": "1.0.0",
+      "store_url": "https://play.google.com/store/apps/details?id=com.evlome.calculatorplus",
+      "update_message": "Bug fixes and performance improvements."
+    }
+  },
+  "workout": {
+    "ios": {
+      "latest_version": "5.0.6",
+      "min_supported_version": "5.0.6",
+      "store_url": "https://apps.apple.com/app/id6773301248",
+      "update_message": "Bug fixes and performance improvements."
+    },
+    "android": {
+      "latest_version": "5.0.6",
+      "min_supported_version": "5.0.6",
+      "store_url": "https://play.google.com/store/apps/details?id=com.paisphere.evlomegym",
+      "update_message": "Bug fixes and performance improvements."
+    }
+  },
+  "fuel": {
+    "ios": {
+      "latest_version": "5.0.6",
+      "min_supported_version": "5.0.6",
+      "store_url": "https://apps.apple.com/app/id6774169820",
+      "update_message": "Bug fixes and performance improvements."
+    },
+    "android": {
+      "latest_version": "5.0.6",
+      "min_supported_version": "5.0.6",
+      "store_url": "https://play.google.com/store/apps/details?id=com.paisphere.evlomefuel",
+      "update_message": "Bug fixes and performance improvements."
+    }
+  }
+}
