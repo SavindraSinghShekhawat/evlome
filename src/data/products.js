@@ -47,7 +47,9 @@ export const suiteApps = [
     icon: '/icons/calculator.png',
     accentColor: '#7c3aed',
     categoryGradient: 'linear-gradient(90deg, #a855f7 0%, #7c3aed 50%, #6d28d9 100%)',
-    status: 'beta',
+    status: 'production',
+    appStoreUrl: 'https://apps.apple.com/app/id6816352413',
+    playStoreUrl: 'https://play.google.com/store/apps/details?id=com.evlome.calculatorplus',
     privacyLink: '/calculator/privacy',
     termsLink: '/calculator/terms'
   },

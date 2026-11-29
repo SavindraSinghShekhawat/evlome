@@ -38,22 +38,26 @@ export const renderBetaPage = (parentApp = null) => {
         <strong style="color: #0f172a; font-weight: 600;">Early Access Advisory:</strong> These apps are currently in active beta testing. For privacy and safety, please use sample or non-sensitive data when testing health, cycle, and biometrics tools.
       </div>
 
-      ${parentApp && parentApp.id === 'ludo-prince' ? `
+      ${parentApp && (parentApp.status === 'production' || parentApp.id === 'ludo-prince' || parentApp.id === 'calculator') ? `
         <div class="production-notice-card" style="background: rgba(2, 132, 199, 0.06); border: 1px solid rgba(2, 132, 199, 0.25); border-radius: 18px; padding: 1.25rem 1.5rem; margin-bottom: 2rem; display: flex; flex-direction: column; gap: 0.75rem;">
           <div style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: #0284c7; font-size: 14px;">
             <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #0284c7;"></span>
-            Ludo Prince is already Live in Production!
+            ${parentApp.title} is already Live in Production!
           </div>
           <p style="font-size: 13px; color: var(--text-secondary); margin: 0; line-height: 1.5;">
-            You can download the full release version directly today on iOS and Android. Use this application form only if you wish to join the private test pool for upcoming experimental game builds and balance updates.
+            You can download the full release version directly today on iOS and Android. Use this application form only if you wish to join the private test pool for upcoming experimental builds and updates.
           </p>
           <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 0.25rem;">
-            <a href="https://apps.apple.com/app/id6760012267" target="_blank" rel="noopener noreferrer" class="btn-glass" style="padding: 0.45rem 1rem; font-size: 12px; border-color: rgba(2, 132, 199, 0.4); color: #0284c7;">
-              Download on App Store &rarr;
-            </a>
-            <a href="https://play.google.com/store/apps/details?id=com.paisphere.ludoprince" target="_blank" rel="noopener noreferrer" class="btn-glass" style="padding: 0.45rem 1rem; font-size: 12px; border-color: rgba(2, 132, 199, 0.4); color: #0284c7;">
-              Get on Google Play &rarr;
-            </a>
+            ${(parentApp.appStoreUrl || parentApp.id === 'ludo-prince' || parentApp.id === 'calculator') ? `
+              <a href="${parentApp.appStoreUrl || (parentApp.id === 'calculator' ? 'https://apps.apple.com/app/id6816352413' : 'https://apps.apple.com/app/id6760012267')}" target="_blank" rel="noopener noreferrer" class="btn-glass" style="padding: 0.45rem 1rem; font-size: 12px; border-color: rgba(2, 132, 199, 0.4); color: #0284c7;">
+                Download on App Store &rarr;
+              </a>
+            ` : ''}
+            ${(parentApp.playStoreUrl || parentApp.id === 'ludo-prince' || parentApp.id === 'calculator') ? `
+              <a href="${parentApp.playStoreUrl || (parentApp.id === 'calculator' ? 'https://play.google.com/store/apps/details?id=com.evlome.calculatorplus' : 'https://play.google.com/store/apps/details?id=com.paisphere.ludoprince')}" target="_blank" rel="noopener noreferrer" class="btn-glass" style="padding: 0.45rem 1rem; font-size: 12px; border-color: rgba(2, 132, 199, 0.4); color: #0284c7;">
+                Get on Google Play &rarr;
+              </a>
+            ` : ''}
           </div>
         </div>
       ` : ''}

@@ -89,7 +89,7 @@ document.querySelector('#app').innerHTML = `
         <div>
           <div class="footer-col-heading">The Suite</div>
           <ul class="footer-links-list">
-            <li><a href="/calculator" onclick="if(event){ event.preventDefault(); navigate('/calculator'); }">Calculator+ <span style="font-size:10px; color:#7c3aed; font-weight:700;">(Beta)</span></a></li>
+            <li><a href="/calculator" onclick="if(event){ event.preventDefault(); navigate('/calculator'); }">Calculator+ <span style="font-size:10px; color:#059669; font-weight:700;">(&bull; Live)</span></a></li>
             <li><a href="/cycle" onclick="if(event){ event.preventDefault(); navigate('/cycle'); }">Cycle <span style="font-size:10px; color:#7c3aed; font-weight:700;">(Beta)</span></a></li>
             <li><a href="/activity" onclick="if(event){ event.preventDefault(); navigate('/activity'); }">Activity <span style="font-size:10px; color:#b45309; font-weight:700;">(In Dev)</span></a></li>
             <li><a href="/nutrition" onclick="if(event){ event.preventDefault(); navigate('/nutrition'); }">Nutrition <span style="font-size:10px; color:#b45309; font-weight:700;">(In Dev)</span></a></li>
