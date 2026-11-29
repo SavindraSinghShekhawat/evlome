@@ -11,7 +11,8 @@ import {
   APP_ID_TO_FORM_VALUE,
   FORM_VALUE_TO_APP_ID,
   EMAIL_REGEX,
-  validateBetaForm
+  validateBetaForm,
+  isLikelyBotSubmission
 } from '../src/utils/betaFormValidation.js';
 
 import { renderBetaPage } from '../src/pages/beta.js';
@@ -302,6 +303,21 @@ describe('EVLOME Beta Form — Validation Engine', () => {
     assert.strictEqual(result.isValid, true);
     const queryString = result.payload.toString();
     assert.ok(queryString.includes(`${encodeURIComponent(FORM_ENTRY_IDS.specificApps)}=Calculator%2B`));
+  });
+
+  it('should render realistic honeypot input and timestamp on beta form', () => {
+    const html = renderBetaPage(null);
+    assert.ok(html.includes('id="beta-company"'));
+    assert.ok(html.includes('name="company"'));
+    assert.ok(html.includes('class="form-input"'));
+    assert.ok(html.includes('tabindex="-1"'));
+    assert.ok(html.includes('data-rendered-at="'));
+  });
+
+  it('should flag filled honeypot or instant submit as likely bot', () => {
+    assert.strictEqual(isLikelyBotSubmission({ honeypotValue: 'https://spam.example' }), true);
+    assert.strictEqual(isLikelyBotSubmission({ honeypotValue: '', renderedAtMs: 10000, submittedAtMs: 11000 }), true);
+    assert.strictEqual(isLikelyBotSubmission({ honeypotValue: '', renderedAtMs: 10000, submittedAtMs: 15000 }), false);
   });
 });
 

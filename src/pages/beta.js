@@ -78,7 +78,12 @@ export const renderBetaPage = (parentApp = null) => {
 
       <!-- Beta Application Form Wrap -->
       <div id="beta-form-wrap">
-        <form class="custom-beta-form" action="https://docs.google.com/forms/d/e/1FAIpQLSekI29k1t9_IqrNwZvtcHeIEebY7HNj471CspOid_TlKLoJ9Q/formResponse" method="post" target="hidden_iframe" novalidate onsubmit="return window.handleBetaSubmit(event)" oninput="window.clearBetaError(event)" onchange="window.clearBetaError(event)">
+        <form class="custom-beta-form" data-rendered-at="${Date.now()}" action="https://docs.google.com/forms/d/e/1FAIpQLSekI29k1t9_IqrNwZvtcHeIEebY7HNj471CspOid_TlKLoJ9Q/formResponse" method="post" target="hidden_iframe" novalidate onsubmit="return window.handleBetaSubmit(event)" oninput="window.clearBetaError(event)" onchange="window.clearBetaError(event)">
+          
+          <div class="form-group beta-contact-meta">
+            <label for="beta-company" class="form-label">Company / Organization</label>
+            <input type="text" id="beta-company" name="company" tabindex="-1" autocomplete="new-password" placeholder="Acme Corp" class="form-input" />
+          </div>
           
           <!-- Name Inputs -->
           <div class="form-row">

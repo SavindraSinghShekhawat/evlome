@@ -54,6 +54,33 @@ export const FORM_VALUE_TO_APP_ID = Object.fromEntries(
 
 export const EMAIL_REGEX = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
 
+export const MIN_HUMAN_SUBMIT_MS = 2500;
+
+/**
+ * Detects likely automated bot submissions via honeypot and fill-time checks.
+ * @param {Object} params
+ * @param {string} [params.honeypotValue]
+ * @param {number} [params.renderedAtMs]
+ * @param {number} [params.submittedAtMs]
+ * @returns {boolean}
+ */
+export function isLikelyBotSubmission({
+  honeypotValue = '',
+  renderedAtMs = 0,
+  submittedAtMs = Date.now(),
+} = {}) {
+  if ((honeypotValue || '').trim().length > 0) {
+    return true;
+  }
+  if (Number.isFinite(renderedAtMs) && renderedAtMs > 0) {
+    const elapsed = submittedAtMs - renderedAtMs;
+    if (elapsed >= 0 && elapsed < MIN_HUMAN_SUBMIT_MS) {
+      return true;
+    }
+  }
+  return false;
+}
+
 /**
  * Validates the beta form submission payload
  * @param {Object} data

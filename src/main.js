@@ -4,7 +4,7 @@ import { renderHome } from './pages/home.js';
 import { renderAppPage } from './pages/appDetail.js';
 import { renderBetaPage } from './pages/beta.js';
 import { renderPrivacyPolicy, renderTermsOfService } from './pages/legal.js';
-import { validateBetaForm, FORM_ENTRY_IDS, APP_ID_TO_FORM_VALUE } from './utils/betaFormValidation.js';
+import { validateBetaForm, isLikelyBotSubmission, FORM_ENTRY_IDS, APP_ID_TO_FORM_VALUE } from './utils/betaFormValidation.js';
 
 // Export ecosystem data
 export { allProducts, suiteApps, gamesData, getProductById };
@@ -222,6 +222,16 @@ window.handleBetaSubmit = function(event) {
 
     if (!firstInvalidElement) firstInvalidElement = group;
   };
+
+  const honeypotValue = form.querySelector('#beta-company')?.value || '';
+  const renderedAtMs = Number(form.getAttribute('data-rendered-at') || 0);
+  if (isLikelyBotSubmission({ honeypotValue, renderedAtMs })) {
+    const wrap = document.getElementById('beta-form-wrap');
+    const success = document.getElementById('success-message');
+    if (wrap) wrap.style.display = 'none';
+    if (success) success.style.display = 'flex';
+    return false;
+  }
 
   const formData = {
     firstName: form.querySelector('#beta-first-name')?.value || '',
